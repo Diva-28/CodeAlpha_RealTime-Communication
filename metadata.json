@@ -1,0 +1,8 @@
+{
+  "name": "NexusMeet AI - Next-Gen Collaboration",
+  "description": "A feature-rich video conferencing and real-time collaboration tool featuring AI-powered summaries, live whiteboard, and secure file sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
